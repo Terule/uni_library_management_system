@@ -2,6 +2,8 @@
 
 A complete console-based Library Management System developed in **C**. This project was created to demonstrate proficiency in software engineering concepts, modular programming, file handling, and data structures.
 
+<br>
+
 ## 🚀 Features
 
 ### 📖 Book Management
