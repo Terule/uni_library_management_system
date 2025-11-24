@@ -48,15 +48,14 @@ You need a C compiler like **GCC** installed on your system.
 
 Navigate to the project root directory and run:
 
-```bash
-gcc src/main.c src/menu.c src/utils.c src/book.c src/user.c src/loan.c -o LibrarySystem
-```
+```gcc src/main.c src/menu.c src/utils.c src/book.c src/user.c src/loan.c -o LibrarySystem```
+
 ### Running
 
 * **Windows:** ```LibrarySystem.exe```
 * **Linux/Mac:** ```./LibrarySystem```
 
-> Nota: O sistema criará automaticamente uma pasta **data/** para armazenar seus arquivos de dados na primeira execução.
+> **Note:** The system will automatically create a **data/** folder to store your data files on the first run.
 
 <br>
 
